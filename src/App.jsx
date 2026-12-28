@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import {
-  ArrowDown, ArrowRight, CalendarDays, Camera, Clock3, Coffee, Heart,
+  ArrowDown, ArrowRight, CalendarDays, Camera, Clock3, Coffee, Guitar, Heart,
   MapPin, MountainSnow, Snowflake, Sparkles,
 } from 'lucide-react'
 
@@ -12,28 +12,28 @@ const activities = [
     Icon: MountainSnow,
     title: 'A Little Mountain Adventure',
     text: "Let's enjoy the beautiful winter scenery, breathe some fresh mountain air, and take a peaceful walk together.",
-    detail: 'A quiet trail, just us',
+    detail: 'Four sets of footprints',
     tone: 'mountain',
   },
   {
     Icon: Snowflake,
     title: 'Snowy Moments',
     text: "Let's play in the snow, laugh, and make some unforgettable memories.",
-    detail: 'A little snow-day magic',
+    detail: 'Mittens up, riffs up',
     tone: 'snow',
   },
   {
     Icon: Coffee,
     title: 'Hot Chocolate Time',
     text: 'Something warm, sweet, and cozy to make our winter day even more special.',
-    detail: 'Extra marshmallows, maybe?',
+    detail: 'Marshmallows for everyone',
     tone: 'cocoa',
   },
   {
     Icon: Camera,
     title: 'Little Memories',
     text: "Let's take some cute pictures to remember this beautiful day.",
-    detail: 'One for the keepsake box',
+    detail: 'One silly group photo',
     tone: 'memory',
   },
 ]
@@ -67,18 +67,19 @@ function Intro({ onOpen }) {
       srcSet="https://images.unsplash.com/photo-1744081780163-13c9bf48d683?auto=format&fit=crop&w=1200&q=82 1200w, https://images.unsplash.com/photo-1744081780163-13c9bf48d683?auto=format&fit=crop&w=2200&q=86 2200w"
       sizes="100vw" alt="Snow-covered evergreens and a quiet mountain range in winter" fetchPriority="high" />
     <div className="intro-filmgrain" aria-hidden="true" />
-    <header className="intro-brand"><span className="brand-star"><Snowflake size={17} /></span><span>A LITTLE WINTER DATE</span></header>
+    <header className="intro-brand"><span className="brand-star"><Snowflake size={17} /></span><span>A LITTLE WINTER OUTING</span></header>
     <div className="intro-copy">
       <span className="intro-overline"><span /> A LITTLE NOTE, JUST FOR YOU <span /></span>
-      <h1>Hey, You! <em>♡</em></h1>
-      <p>I have a little question for you...</p>
+      <h1>Hey, Tumee! <em>♡</em></h1>
+      <p>I have a little cozy surprise for you...</p>
+      <div className="metal-note"><Guitar size={14} /><span>soft snow · a little heavy metal · warm cocoa</span><span className="metal-note-heart">♥</span></div>
       <motion.button className="open-surprise" type="button" onClick={openSurprise} disabled={opening}
         whileHover={reduceMotion ? undefined : { y: -3 }} whileTap={reduceMotion ? undefined : { scale: .98 }}>
         {opening ? 'Just a little moment…' : 'Open your little surprise'}
         <Sparkles size={16} />
       </motion.button>
     </div>
-    <div className="intro-bottom"><span>ONE WINTER DAY · TWO PEOPLE</span><span>JANUARY 03, 2027</span></div>
+    <div className="intro-bottom"><span>FOUR FRIENDS · ONE WINTER DAY</span><span>JANUARY 03, 2027</span></div>
     <a className="photo-credit photo-credit--hero" href="https://unsplash.com/photos/snowy-mountain-range-with-evergreen-trees-wDgcKgAOccY" target="_blank" rel="noreferrer">Photo by Tristan Frank / Unsplash</a>
   </motion.section>
 }
@@ -87,7 +88,7 @@ function SiteHeader() {
   return <header className="site-header">
     <a className="site-brand" href="#top" aria-label="A Little Winter Date, back to top">
       <span className="site-brand-mark"><Snowflake size={18} /></span>
-      <span><small>A LITTLE</small><strong>winter date?</strong></span>
+      <span><small>A LITTLE</small><strong>winter outing?</strong></span>
     </a>
     <nav className="site-nav" aria-label="Invitation sections">
       <a href="#our-plan">Our little plan</a>
@@ -110,16 +111,16 @@ function InvitationLetter() {
         <span className="letter-corner letter-corner--two" aria-hidden="true">♡</span>
         <SectionEyebrow>A LITTLE THOUGHT I HAD</SectionEyebrow>
         <div className="letter-copy handwritten">
-          <p className="letter-opening">I was thinking...</p>
-          <p>What if we escaped the busy world for a little while?</p>
-          <p>Just you, me, the mountains, the snow, and a cup of warm hot chocolate.</p>
-          <p>Wouldn't that be lovely?</p>
+          <p className="letter-opening">Tumee, I was thinking...</p>
+          <p>What if we took a tiny break from the busy world?</p>
+          <p>You, me, and maybe two friends—off to the mountains for soft snow, warm cocoa, very silly photos, and a little heavy metal on the playlist.</p>
+          <p>Wouldn't that be sweet?</p>
         </div>
         <div className="letter-divider"><span>❄</span></div>
-        <p className="invitation-question">Would you like to go on a<br /><em>little winter date with me?</em></p>
+        <p className="invitation-question">Tumee, would you like to come with me<br /><em>for a little winter adventure?</em></p>
         <a className="letter-next" href="#our-plan">Take a peek at our little plan <ArrowDown size={15} /></a>
       </div>
-      <div className="letter-side-note handwritten"><span>no big plans...</span><strong>just a little<br />magic ♡</strong></div>
+      <div className="letter-side-note handwritten"><span>more mittens...</span><strong>more marshmallows<br />more giggles ♡</strong></div>
     </motion.div>
   </section>
 }
@@ -131,7 +132,7 @@ function PlanSection() {
       <motion.div className="section-heading" initial={reduceMotion ? false : { opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: .65 }}>
         <SectionEyebrow>OUR LITTLE PLAN</SectionEyebrow>
         <h2>A day made of<br /><em>little lovely things.</em></h2>
-        <p>No rush, no big itinerary. Just the two of us and a few small moments worth keeping.</p>
+        <p>No rush, no big itinerary. Maybe just four of us, a little snow, and a few lovely moments to keep.</p>
       </motion.div>
       <div className="activity-grid">
         {activities.map(({ Icon, title, text, detail, tone }, index) => <motion.article key={title} className={`activity-card activity-card--${tone}`}
@@ -160,9 +161,13 @@ function DateCard() {
         </div>
         <div className="date-rule" aria-hidden="true" />
         <div className="date-details">
-          <p className="date-note handwritten">A little adventure awaits us.</p>
-          <div className="date-detail"><span className="detail-icon"><MapPin size={16} /></span><span><small>OUR DESTINATION</small><strong>The mountains <em>· to be decided</em></strong></span></div>
-          <div className="date-detail"><span className="detail-icon"><Clock3 size={16} /></span><span><small>MEET-UP TIME</small><strong>To be decided</strong></span></div>
+          <p className="date-note handwritten">Four cozy adventurers, one snowy day.</p>
+          <div className="little-crew" aria-label="You, me, and maybe two friends">
+            <span className="crew-heart">♡</span><span>YOU</span><b>+</b><span>ME</span><b>+</b><span>TWO FRIENDS?</span><span className="crew-sparkle">✧</span>
+          </div>
+          <div className="date-detail"><span className="detail-icon"><MapPin size={16} /></span><span><small>OUR DESTINATION</small><strong>The mountains <em>· spot to decide</em></strong></span></div>
+          <div className="date-detail"><span className="detail-icon"><Heart size={16} /></span><span><small>PICKUP PLAN</small><strong>I'll come pick you up ♡</strong></span></div>
+          <div className="date-detail"><span className="detail-icon"><Clock3 size={16} /></span><span><small>MEET-UP TIME</small><strong>Let's decide together</strong></span></div>
           <div className="date-detail"><span className="detail-icon"><Snowflake size={16} /></span><span><small>DRESS CODE</small><strong>Cozy winter outfits</strong></span></div>
           <div className="date-detail"><span className="detail-icon"><Heart size={16} /></span><span><small>ONE LITTLE REQUEST</small><strong>Bring your warmest smile ♡</strong></span></div>
         </div>
@@ -192,9 +197,9 @@ function BigQuestion() {
     <motion.div className="question-content" initial={reduceMotion ? false : { opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: .75 }}>
       <span className="question-flake" aria-hidden="true">❄</span>
       <SectionEyebrow>THE QUESTION I'VE BEEN SAVING</SectionEyebrow>
-      <h2>So... What do you say?</h2>
-      <p className="question-big">Will you be my<br /><em>winter date?</em></p>
-      <p className="question-soft">Whatever you choose, I'm glad I got to ask. ♡</p>
+      <h2>Tumee, what do you think?</h2>
+      <p className="question-big">You, me,<br /><em>and two friends?</em></p>
+      <p className="question-soft">A tiny winter outing for four sounds pretty lovely, doesn't it? ♡</p>
       <div className="answer-buttons">
         <motion.button type="button" className="answer-button answer-button--yes" onClick={() => setAnswer('yes')}
           whileHover={reduceMotion ? undefined : { y: -3 }} whileTap={reduceMotion ? undefined : { scale: .98 }}>
@@ -209,7 +214,7 @@ function BigQuestion() {
         {answer === 'yes' && <motion.div key="yes" className="answer-message answer-message--yes" role="status"
           initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: .3 }}>
           <span className="answer-message-heart">♡</span>
-          <p><strong>YAY!! You just made my day! ♡</strong><br />I can't wait to spend this little winter adventure with you.</p>
+          <p><strong>YAY!! That sounds so cute! ♡</strong><br />I'll pick you up, bring the cocoa, and we can make it a four-person snow day—with a little heavy metal on the playlist.</p>
         </motion.div>}
         {answer === 'maybe' && <motion.div key="maybe" className="answer-message answer-message--maybe" role="status"
           initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: .3 }}>
@@ -235,8 +240,8 @@ function LoveNote() {
       <AnimatePresence initial={false}>{open && <motion.div id="love-note" className="note-paper"
         initial={{ opacity: 0, height: 0, y: -8 }} animate={{ opacity: 1, height: 'auto', y: 0 }} exit={{ opacity: 0, height: 0, y: -6 }} transition={{ duration: .42 }}>
         <div className="note-paper-copy handwritten">
-          <p>Sometimes, the simplest moments become the most beautiful memories.</p>
-          <p>And I thought it would be lovely to share one of those moments with you.</p>
+          <p>Sometimes the best memories start with a small plan and good company.</p>
+          <p>I'll come pick you up, and maybe we can bring two friends along. Snow, cocoa, and a tiny bit of heavy metal sound pretty lovely to me.</p>
           <p className="note-signoff">See you on January 3rd? ♡</p>
         </div>
       </motion.div>}</AnimatePresence>
