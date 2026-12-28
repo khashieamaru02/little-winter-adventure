@@ -1,6 +1,6 @@
-# A Little Winter Date?
+# A Little Winter Outing?
 
-A quiet, romantic winter invitation built with React, Vite, Framer Motion, and Lucide. It opens like a little note, then unfolds into the plan, date details, an unpressured yes/maybe choice, and a personal note. The page uses no audio, accounts, or backend.
+A sweet, playful winter invitation built with React, Vite, Framer Motion, and Lucide. It opens like a little note, then unfolds into a cozy mountain plan for four, date details, an unpressured yes/maybe choice, and a personal note. The page uses no audio, accounts, or backend.
 
 ## Run it
 
@@ -17,4 +17,4 @@ The `main` branch runs the workflow in `.github/workflows/deploy.yml`. Set the r
 
 ## Invitation details
 
-The date is Sunday, January 3, 2027. The mountain destination and meeting time are intentionally shown as “to be decided” so the invite does not invent either detail. The opening photograph is by Tristan Frank on Unsplash: https://unsplash.com/photos/snowy-mountain-range-with-evergreen-trees-wDgcKgAOccY
+The date is Sunday, January 3, 2027. The mountain destination and time are still open, while the invite says the host will pick Tumee up. The outing is phrased as a possible group of four: Tumee, the host, and two friends. A small heavy-metal nod appears in the copy and visual details; there is no audio. The opening photograph is by Tristan Frank on Unsplash: https://unsplash.com/photos/snowy-mountain-range-with-evergreen-trees-wDgcKgAOccY
