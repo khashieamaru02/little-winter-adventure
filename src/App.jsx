@@ -67,7 +67,7 @@ function Intro({ onOpen }) {
       srcSet="https://images.unsplash.com/photo-1744081780163-13c9bf48d683?auto=format&fit=crop&w=1200&q=82 1200w, https://images.unsplash.com/photo-1744081780163-13c9bf48d683?auto=format&fit=crop&w=2200&q=86 2200w"
       sizes="100vw" alt="Snow-covered evergreens and a quiet mountain range in winter" fetchPriority="high" />
     <div className="intro-filmgrain" aria-hidden="true" />
-    <header className="intro-brand"><span className="brand-star"><Snowflake size={17} /></span><span>A LITTLE WINTER OUTING</span></header>
+    <header className="intro-brand"><span className="brand-star"><Snowflake size={17} /></span><span>A LITTLE WINTER DATE</span></header>
     <div className="intro-copy">
       <span className="intro-overline"><span /> A LITTLE NOTE, JUST FOR TUMEE <span /></span>
       <h1>Hey, Tumee! <em>♡</em></h1>
@@ -88,7 +88,7 @@ function SiteHeader() {
   return <header className="site-header">
     <a className="site-brand" href="#top" aria-label="A Little Winter Date, back to top">
       <span className="site-brand-mark"><Snowflake size={18} /></span>
-      <span><small>A LITTLE</small><strong>winter outing?</strong></span>
+      <span><small>JUST FOR TUMEE</small><strong>winter date?</strong></span>
     </a>
     <nav className="site-nav" aria-label="Invitation sections">
       <a href="#our-plan">Our little plan</a>
@@ -117,7 +117,7 @@ function InvitationLetter() {
           <p>Wouldn't that be sweet?</p>
         </div>
         <div className="letter-divider"><span>❄</span></div>
-        <p className="invitation-question">Tumee, would you like to come with me<br /><em>for a little winter date?</em></p>
+        <p className="invitation-question">Tumee, will you join me for a<br /><em>little winter date?</em></p>
         <a className="letter-next" href="#our-plan">Take a peek at our little plan <ArrowDown size={15} /></a>
       </div>
       <div className="letter-side-note handwritten"><span>more mittens...</span><strong>more marshmallows<br />more giggles ♡</strong></div>
